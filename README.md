@@ -27,7 +27,7 @@ A modern, presentation-ready Bank Management System built with **Python**, **Obj
 | Role | Username | Password | Holder |
 | --- | --- | --- | --- |
 | Customer | `haseeb` | `1234` | Haseeb Mahmood |
-| Customer | `mohsin` | `1234` | Mohsin Ali |
+| Customer | `mohsin` | `1234` | Mohsin Sajjad |
 | Admin / Staff | `admin` | `admin123` | Bank Administrator |
 
 ---

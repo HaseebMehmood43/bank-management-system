@@ -36,7 +36,7 @@ class BankService:
     def _seed_demo(self):
         admin = Customer("Bank Administrator", "admin", "admin@summitbank.pk", "0300-0000001", "35202-0000000-1", "admin", "CUST-ADMIN1", "admin123")
         haseeb = Customer("Haseeb Mahmood", "haseeb", "haseeb@summitbank.pk", "0300-1234567", "35202-1111111-3", "customer", "CUST-100001", "1234")
-        mohsin = Customer("Mohsin Ali", "mohsin", "mohsin@summitbank.pk", "0301-7654321", "35202-2222222-5", "customer", "CUST-100002", "1234")
+        mohsin = Customer("Mohsin Sajjad", "mohsin", "mohsin@summitbank.pk", "0301-7654321", "35202-2222222-5", "customer", "CUST-100002", "1234")
         for c in (admin, haseeb, mohsin):
             self.customers[c.customer_id] = c
 
@@ -62,7 +62,7 @@ class BankService:
 
         hs.withdraw(5000)
         mt.deposit(5000)
-        self._log(hs, "Transfer Out", 5000, "Transfer to Mohsin Ali", mt.account_number)
+        self._log(hs, "Transfer Out", 5000, "Transfer to Mohsin Sajjad", mt.account_number)
         self._log(mt, "Transfer In", 5000, "Received from Haseeb Mahmood", hs.account_number)
         self._save()
 

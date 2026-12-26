@@ -85,7 +85,7 @@
     "tx_type": "Transfer Out",
     "amount": 5000.0,
     "balance_after": 90000.0,
-    "description": "Transfer to Mohsin Ali",
+    "description": "Transfer to Mohsin Sajjad",
     "counterparty_account": "SM-1002-3001",
     "timestamp": "2026-12-26 08:55:42"
   },
