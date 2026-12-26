@@ -1,0 +1,44 @@
+[
+  {
+    "account_number": "SM-1001-2001",
+    "customer_id": "CUST-100001",
+    "account_type": "Savings",
+    "balance": 90000.0,
+    "status": "Active",
+    "created_at": "2026-12-26 08:55:42",
+    "interest_rate": 8.5,
+    "min_balance": 1000.0,
+    "tx_limit": 100000.0
+  },
+  {
+    "account_number": "SM-1001-2002",
+    "customer_id": "CUST-100001",
+    "account_type": "Current",
+    "balance": 36500.0,
+    "status": "Active",
+    "created_at": "2026-12-26 08:55:42",
+    "overdraft_limit": 25000.0,
+    "maintenance_fee": 250.0
+  },
+  {
+    "account_number": "SM-1002-3001",
+    "customer_id": "CUST-100002",
+    "account_type": "Student",
+    "balance": 28500.0,
+    "status": "Active",
+    "created_at": "2026-12-26 08:55:42",
+    "interest_rate": 5.0,
+    "tx_limit": 25000.0
+  },
+  {
+    "account_number": "SM-1002-3002",
+    "customer_id": "CUST-100002",
+    "account_type": "Savings",
+    "balance": 52000.0,
+    "status": "Active",
+    "created_at": "2026-12-26 08:55:42",
+    "interest_rate": 8.5,
+    "min_balance": 1000.0,
+    "tx_limit": 100000.0
+  }
+]

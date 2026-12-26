@@ -1,0 +1,35 @@
+[
+  {
+    "customer_id": "CUST-ADMIN1",
+    "full_name": "Bank Administrator",
+    "username": "admin",
+    "email": "admin@summitbank.pk",
+    "phone": "0300-0000001",
+    "cnic": "35202-0000000-1",
+    "role": "admin",
+    "password_hash": "8e48748c97cf6a41340de8fce3b13d13$e20d304757f601184ffbf2c1d0abdbdf74b9c46b54a07e0b786c14fada15c400",
+    "created_at": "2026-12-26 08:55:42"
+  },
+  {
+    "customer_id": "CUST-100001",
+    "full_name": "Haseeb Mahmood",
+    "username": "haseeb",
+    "email": "haseeb@summitbank.pk",
+    "phone": "0300-1234567",
+    "cnic": "35202-1111111-3",
+    "role": "customer",
+    "password_hash": "65d2ff770cadab5f95c75b01bd2dbaa1$b9fedc6622617c27507e75335877c09bcb5bdafa5ee4c608d365723097706813",
+    "created_at": "2026-12-26 08:55:42"
+  },
+  {
+    "customer_id": "CUST-100002",
+    "full_name": "Mohsin Ali",
+    "username": "mohsin",
+    "email": "mohsin@summitbank.pk",
+    "phone": "0301-7654321",
+    "cnic": "35202-2222222-5",
+    "role": "customer",
+    "password_hash": "6725ef480956bfb6d902d3185c82628b$2d4e73169889729cb597167f8ddcaba4d5cbc3fe0ab871d9c2b16ac89e6bf436",
+    "created_at": "2026-12-26 08:55:42"
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "transaction_id": "TXN-B8331480",
+    "account_number": "SM-1001-2001",
+    "tx_type": "Deposit",
+    "amount": 85000.0,
+    "balance_after": 85000.0,
+    "description": "Initial opening deposit",
+    "counterparty_account": "",
+    "timestamp": "2026-12-26 08:55:42"
+  },
+  {
+    "transaction_id": "TXN-69D1F197",
+    "account_number": "SM-1001-2001",
+    "tx_type": "Withdrawal",
+    "amount": 12000.0,
+    "balance_after": 73000.0,
+    "description": "ATM cash withdrawal",
+    "counterparty_account": "",
+    "timestamp": "2026-12-26 08:55:42"
+  },
+  {
+    "transaction_id": "TXN-E328A113",
+    "account_number": "SM-1001-2001",
+    "tx_type": "Deposit",
+    "amount": 22000.0,
+    "balance_after": 95000.0,
+    "description": "Freelance project payout",
+    "counterparty_account": "",
+    "timestamp": "2026-12-26 08:55:42"
+  },
+  {
+    "transaction_id": "TXN-F3786051",
+    "account_number": "SM-1001-2002",
+    "tx_type": "Deposit",
+    "amount": 45000.0,
+    "balance_after": 45000.0,
+    "description": "Opening business deposit",
+    "counterparty_account": "",
+    "timestamp": "2026-12-26 08:55:42"
+  },
+  {
+    "transaction_id": "TXN-97199FF1",
+    "account_number": "SM-1001-2002",
+    "tx_type": "Withdrawal",
+    "amount": 8500.0,
+    "balance_after": 36500.0,
+    "description": "Utility bill payment",
+    "counterparty_account": "",
+    "timestamp": "2026-12-26 08:55:42"
+  },
+  {
+    "transaction_id": "TXN-E3A80E3F",
+    "account_number": "SM-1002-3001",
+    "tx_type": "Deposit",
+    "amount": 28000.0,
+    "balance_after": 28000.0,
+    "description": "Scholarship credit",
+    "counterparty_account": "",
+    "timestamp": "2026-12-26 08:55:42"
+  },
+  {
+    "transaction_id": "TXN-0B699616",
+    "account_number": "SM-1002-3001",
+    "tx_type": "Withdrawal",
+    "amount": 4500.0,
+    "balance_after": 23500.0,
+    "description": "Semester books purchase",
+    "counterparty_account": "",
+    "timestamp": "2026-12-26 08:55:42"
+  },
+  {
+    "transaction_id": "TXN-B10C84CF",
+    "account_number": "SM-1002-3002",
+    "tx_type": "Deposit",
+    "amount": 52000.0,
+    "balance_after": 52000.0,
+    "description": "Initial savings deposit",
+    "counterparty_account": "",
+    "timestamp": "2026-12-26 08:55:42"
+  },
+  {
+    "transaction_id": "TXN-8326D4A0",
+    "account_number": "SM-1001-2001",
+    "tx_type": "Transfer Out",
+    "amount": 5000.0,
+    "balance_after": 90000.0,
+    "description": "Transfer to Mohsin Ali",
+    "counterparty_account": "SM-1002-3001",
+    "timestamp": "2026-12-26 08:55:42"
+  },
+  {
+    "transaction_id": "TXN-526C744E",
+    "account_number": "SM-1002-3001",
+    "tx_type": "Transfer In",
+    "amount": 5000.0,
+    "balance_after": 28500.0,
+    "description": "Received from Haseeb Mahmood",
+    "counterparty_account": "SM-1001-2001",
+    "timestamp": "2026-12-26 08:55:42"
+  }
+]
